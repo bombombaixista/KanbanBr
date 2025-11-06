@@ -1,0 +1,23 @@
+# Build results
+bin/
+obj/
+
+# Publicações
+publish/
+
+# Arquivos de usuário e IDE
+*.user
+*.suo
+*.vscode/
+*.swp
+*.tmp
+
+# Logs
+*.log
+
+# Configurações locais
+*.db
+*.DS_Store
+
+# Testes e relatórios
+TestResults/
